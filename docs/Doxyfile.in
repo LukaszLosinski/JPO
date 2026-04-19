@@ -1,0 +1,12 @@
+PROJECT_NAME     = "Analizator Tekstu"
+PROJECT_NUMBER   = 1.0
+PROJECT_BRIEF    = "Aplikacja do analizy tekstu z uzyciem modelu jezykowego Bielik"
+OUTPUT_DIRECTORY = @CMAKE_CURRENT_BINARY_DIR@/docs
+INPUT            = @CMAKE_CURRENT_SOURCE_DIR@/src
+RECURSIVE        = YES
+FILE_PATTERNS    = *.h *.cpp
+EXTRACT_ALL      = YES
+GENERATE_HTML    = YES
+GENERATE_LATEX   = NO
+QUIET            = YES
+JAVADOC_AUTOBRIEF = YES

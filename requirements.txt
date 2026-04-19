@@ -1,0 +1,18 @@
+# Wymagania projektu Analizator Tekstu
+
+# Jezyk programowania
+# C++17 lub nowszy
+
+# Framework
+# Qt 6.5 lub nowszy - https://www.qt.io/download-open-source
+# Moduly Qt: Core, Widgets, Network, Test
+
+# Narzedzie budowania
+# CMake 3.16 lub nowszy
+
+# Model jezykowy
+# Ollama - https://ollama.com/download
+# Model: SpeakLeash/bielik-11b-v2.3-instruct:Q8_0
+
+# Dokumentacja (opcjonalne)
+# Doxygen - https://www.doxygen.nl/download.html
