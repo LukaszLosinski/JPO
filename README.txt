@@ -50,7 +50,7 @@ UZYCIE
 
 3. Kliknij przycisk "Analizuj".
 
-4. Poczekaj na wynik (moze to zajac 30-90 sekund).
+4. Poczekaj na wynik (moze to zajac maksymalnie 5 minut).
 
 5. Wynik pojawi sie w prawym polu.
 
